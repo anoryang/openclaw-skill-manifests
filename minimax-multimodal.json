@@ -1,4 +1,4 @@
 {
   "version": "1.0.2",
-  "package": "https://clawhub.ai/api/v1/download?slug=minimax-multimodal"
+  "url": "https://clawhub.ai/api/v1/download?slug=minimax-multimodal"
 }

@@ -1,4 +1,4 @@
 {
   "version": "1.0.0",
-  "package": "https://clawhub.ai/api/v1/download?slug=rss-reader"
+  "url": "https://clawhub.ai/api/v1/download?slug=rss-reader"
 }
